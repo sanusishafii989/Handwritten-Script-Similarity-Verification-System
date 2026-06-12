@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environments
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb
+
+# TensorFlow & Models
+*.h5
+*.pb
+*.saved_model/
+*.tf
+
+# Data & Logs
+logs/
+*.log
+training_logs/
+tensorboard/
+*.json
+
+# Temporary
+temp_uploads/
+test_images/
+*.tmp
+*.temp
+
+# System
+.env
+.env.local
+.env.*.local
+
+# Large files
+*.tar
+*.tar.gz
+*.zip
+*.7z
+
+# Dataset (comment out if you want to version control it)
+dataset/
+
+# Results
+results/
+predictions/
+evaluation/

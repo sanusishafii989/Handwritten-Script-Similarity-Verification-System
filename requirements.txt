@@ -1,0 +1,3 @@
+# Root requirements file for the project workspace.
+# This forwards to the actual project dependency file.
+-r project/requirements.txt

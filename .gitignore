@@ -1,0 +1,36 @@
+# Root .gitignore for Handwritten Script workspace
+
+# Python virtualenv
+.venv/
+venv/
+ENV/
+env/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# IDEs
+.vscode/
+.idea/
+
+# Models and large binaries
+saved_models/
+*.h5
+*.pb
+*.tar
+*.zip
+
+# Logs and tensorboard
+logs/
+tensorboard*/
+
+# Data
+dataset/
+dataset_by_writer/
+
+# Temporary
+*.log
+*.tmp
+*.temp
+.env
