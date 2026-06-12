@@ -5,6 +5,7 @@
 venv/
 ENV/
 env/
+.venv310/
 
 # Python bytecode
 __pycache__/
